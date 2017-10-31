@@ -1,10 +1,10 @@
-**#Trabalho Final – Algoritmos e Programação II**
+# **Trabalho Final – Algoritmos e Programação II**
 
 ***
 
 **Objetivo:** Desenvolver uma aplicação com os conceitos trabalhados no semestre e utilização de novas tecnologias.
 
-**##Proposta:**
+**Proposta:**
 Uma aplicação pequena visando um negócio. Controle de um estoque de uma franquia de supermercados fictícia. 
 
 **Requisitos Funcionais**
@@ -36,7 +36,7 @@ Na tela de venda, o usuário poderá vender os produtos em estoque e o dinheiro 
 Na tela de pesquisa, será mostrado todos os produtos no estoque e seus respectivos códigos. 
 Teremos uma tabela de produtos do fornecedor, onde poderá ser visualizado todos os produtos em estoque do fornecedor. Além disso, poderá ser solicitado o produto requerido. O único limite que temos é o dinheiro no caixa, ele que nos limita quanto e quais produtos iremos comprar do fornecedor. 
 
-**### Projetos seguintes**
+**Projetos seguintes**
 * 1. Registro do fornecedor. 
 * 2. Tabela do fornecedor. 
 * 3. Gerar arquivo PDF. 
