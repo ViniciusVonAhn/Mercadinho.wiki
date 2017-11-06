@@ -2,7 +2,7 @@
 
 ***
 
-### **Funções seguintes**
+### **Funções futuras**
 * Registro do fornecedor. 
 * Tabela do fornecedor. 
 * Gerar arquivo PDF. 
