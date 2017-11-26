@@ -21,7 +21,7 @@ Feita apenas pelo Código de Barra.
  Valor Recebido.
  Troco a ser devolvido.
 
-Requisitos não funcionais:
+Requisitos Não Funcionais:
 - Layout com poucas Opções:
  Poucas Telas.
  Poucas Opções – Telas Objetivas.
