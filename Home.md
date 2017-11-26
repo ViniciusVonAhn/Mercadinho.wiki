@@ -2,29 +2,22 @@
 
 ***
 
-**Objetivo:** Desenvolver uma aplicação com os conceitos trabalhados no semestre e utilização de novas tecnologias.
+**Introdução e Objetivos:**
 
-**Proposta:**
-Uma aplicação pequena visando um negócio. Controle de um estoque de uma franquia de supermercados fictícia. 
+Este projeto tem por finalidade, criar através da coleta de informações um aplicativo que ajude a gerenciar um pequeno mercado.
+Como possuímos um membro que trabalha em Supermercado e a experiência de frequentar minimercados podemos prover um aplicativo que de formar aproximada seja aplicável em estabelecimentos do tipo.
+Temos como finalidade prover um cadastro de produtos com as seguintes especificações:
+- Código do Produto.
+- Código de Barra.
+- Descrição do Produto.
+- Quantidade.
+- Unidade – KG ou UN.
+- Valor Unitário.
+- Adição de Imagem.
+Disponibilizamos também um procedimento de venda que simula um cupom fiscal da seguinte forma:
+- Com a leitura do Código de Barra o usuário acrescenta itens ao cupom e especifica a quantidade que está sendo vendida.
+- Após todos os itens serem adicionados à lista, ele finaliza o cupom diminui no estoque a quantidade de cada produto adicionado.
+- Realiza a multiplicação da Quantidade Vendida com o Valor Unitário dos itens, assim gerando um valor total do cupom.
+- Abre espaço para a adição de um Dinheiro Recebido gerando um Valor de Troco a ser devolvido.
 
-**Requisitos Funcionais**
-* 1. Solicitação de login e senha.
-* 2. Permissões por usuário. 
-* 3. Cadastrar produtos. 
-* 4. Excluir produtos. 
-* 5. Atualizar produtos. 
-* 6. Visualizar produtos. 
-* 7. Pesquisar produtos. 
-* 8. Embalagem (unitário e quilo). 
-* 9. Cadastro de usuário. 
-* 10. Caixa. 
-
-**Requisitos não-funcionais** 
-* 1. Aplicação deve ter um layout simples. 
-* 2. Aplicação deve seguir um tempo de execução rápido. 
-* 3. Uso de programação orientada a objeto sob a plataforma Java. 
-* 4. O sistema deverá se comunicar com o banco de MySQL Server. 
-* 5. O custo inicial para colocar a aplicação em funcionamento deve ser nulo. 
-* 6. Deve ser usado um banco de dados gratuito. 
-* 7. Aplicação será desenvolvida em Maven.
 
