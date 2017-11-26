@@ -4,4 +4,5 @@
 
 ### **Cronograma do projeto:**
 
-****IMAGEM****
+
+![](https://github.com/ViniciusVonAhn/Mercadinho/blob/master/Mercadinho/Mercadinho/src/main/resources/img/cronograma.png)
