@@ -20,6 +20,7 @@ Feita apenas pelo Código de Barra.
  Calculo de Quantidade Vendida vezes Valor Unitário.
  Valor Recebido.
  Troco a ser devolvido.
+
 Requisitos não funcionais:
 - Layout com poucas Opções:
  Poucas Telas.
